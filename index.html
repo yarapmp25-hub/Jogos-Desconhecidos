@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Arquivo Sombrio: um catálogo investigativo de jogos de terror pouco conhecidos.">
+  <title>ARQUIVO SOMBRIO — Dossiês de Horror</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Arquivo Sombrio - início">
+      <span class="brand-mark">A<span>/</span>S</span>
+      <span class="brand-name">ARQUIVO<span>SOMBRIO</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#catalogo">DOSSIÊS</a>
+      <a href="#sobre">O ARQUIVO</a>
+      <a href="#protocolo">PROTOCOLO</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <a class="top-status" href="#catalogo"><span class="status-dot"></span> SISTEMA ONLINE</a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="red-line"></span> DEPARTAMENTO DE INVESTIGAÇÃO DIGITAL <span class="eyebrow-code">REF. 026-Х</span></p>
+        <h1>ALGUNS MEDOS<br> <span>NÃO FAZEM</span><br>BARULHO.</h1>
+        <p class="hero-description">Um arquivo independente dedicado a jogos de horror fora do radar. Investigue histórias, conheça mundos inquietantes e encontre seu próximo pesadelo favorito.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#catalogo">EXPLORAR DOSSIÊS <span>↘</span></a>
+          <a class="button button-ghost" href="#sobre">CONHECER O ARQUIVO</a>
+        </div>
+        <div class="hero-meta">
+          <span><b>05</b> ARQUIVOS ABERTOS</span>
+          <span><b>03</b> NÍVEIS DE ALERTA</span>
+          <span><b>2026</b> EDIÇÃO DIGITAL</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Imagem de atmosfera sombria">
+        <div class="art-frame">
+          <img src="https://cdn.akamai.steamstatic.com/steam/apps/274520/header.jpg" alt="Arte oficial de Darkwood" onerror="this.src='https://cdn.akamai.steamstatic.com/steam/apps/274520/header.jpg'">
+          <div class="art-vignette"></div>
+          <span class="image-stamp">REGISTRO VISUAL // 001</span>
+          <span class="crosshair crosshair-a">+</span><span class="crosshair crosshair-b">+</span>
+        </div>
+        <div class="hero-side-note">NÃO ENTRE<br>SEM REGISTRO<span>///</span></div>
+        <div class="hero-index">FIG. 01 — ARTE OFICIAL / DARKWOOD</div>
+      </div>
+      <div class="hero-bottom-line"><span>ARQUIVO Nº 0001</span><span>ACESSO AUTORIZADO // LEITURA PÚBLICA</span><span>LAT. 00°00'00" — LONG. 00°00'00"</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Aviso">
+      <div class="ticker-track"><span>◆ NEM TODO JOGO É O QUE PARECE</span><span>◆ CINCO DOSSIÊS DISPONÍVEIS</span><span>◆ INVESTIGUE POR SUA CONTA</span><span>◆ NEM TODO JOGO É O QUE PARECE</span><span>◆ CINCO DOSSIÊS DISPONÍVEIS</span></div>
+    </section>
+
+    <section class="catalog section-wrap" id="catalogo">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span class="red-line"></span> BANCO DE DADOS / ENTRADAS</p><h2>ARQUIVOS <span>RECUPERADOS</span></h2></div>
+        <div class="heading-side"><span class="mono">INDEX: HORROR-05</span><span class="small-rule"></span><span class="mono">STATUS: ATIVO</span></div>
+      </div>
+
+      <div class="catalog-tools">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Pesquisar título, gênero ou palavra-chave..." aria-label="Pesquisar jogos"><kbd>ENTER</kbd></label>
+        <div class="filters" role="group" aria-label="Filtrar por categoria">
+          <button class="filter-btn active" data-filter="todos">TODOS <i>05</i></button>
+          <button class="filter-btn" data-filter="psicologico">PSICOLÓGICO</button>
+          <button class="filter-btn" data-filter="sobrevivencia">SOBREVIVÊNCIA</button>
+          <button class="filter-btn" data-filter="pixel">PIXEL ART</button>
+        </div>
+      </div>
+
+      <div class="results-line"><span id="resultCount">05 REGISTROS ENCONTRADOS</span><span>ORDENAÇÃO: RELEVÂNCIA <span class="red">●</span></span></div>
+      <div class="game-grid" id="gameGrid">
+        <article class="game-card featured" data-category="sobrevivencia" data-search="darkwood sobrevivência floresta visão superior horror atmosfera">
+          <a class="card-image" href="#dossier-darkwood" aria-label="Abrir dossiê Darkwood">
+            <img src="https://cdn.akamai.steamstatic.com/steam/apps/274520/header.jpg" alt="Imagem oficial de Darkwood" loading="lazy">
+            <span class="card-number">DOSSIÊ 001</span><span class="card-open">ABRIR ↗</span>
+          </a>
+          <div class="card-content"><div class="card-tags"><span>SOBREVIVÊNCIA</span><span class="alert high">ALERTA 03</span></div><h3>DARKWOOD</h3><p>Uma floresta hostil, recursos escassos e noites em que cada ruído parece anunciar algo.</p><div class="card-footer"><span>TOP-DOWN / SURVIVAL</span><a href="#dossier-darkwood">CONSULTAR FICHA ↗</a></div></div>
+        </article>
+
+        <article class="game-card" data-category="psicologico" data-search="signalis ficção científica psicológico espaço memória pixel art">
+          <a class="card-image" href="#dossier-signalis" aria-label="Abrir dossiê SIGNALIS">
+            <img src="https://cdn.akamai.steamstatic.com/steam/apps/1262350/header.jpg" alt="Imagem oficial de SIGNALIS" loading="lazy">
+            <span class="card-number">DOSSIÊ 002</span><span class="card-open">ABRIR ↗</span>
+          </a>
+          <div class="card-content"><div class="card-tags"><span>PSICOLÓGICO</span><span class="alert high">ALERTA 03</span></div><h3>SIGNALIS</h3><p>Uma busca por respostas em instalações abandonadas, memórias fragmentadas e um futuro estranho.</p><div class="card-footer"><span>SCI-FI / SURVIVAL HORROR</span><a href="#dossier-signalis">CONSULTAR FICHA ↗</a></div></div>
+        </article>
+
+        <article class="game-card" data-category="psicologico" data-search="detention psicológico taiwan escola história folclore 2d">
+          <a class="card-image" href="#dossier-detention" aria-label="Abrir dossiê Detention">
+            <img src="https://cdn.akamai.steamstatic.com/steam/apps/555220/header.jpg" alt="Imagem oficial de Detention" loading="lazy">
+            <span class="card-number">DOSSIÊ 003</span><span class="card-open">ABRIR ↗</span>
+          </a>
+          <div class="card-content"><div class="card-tags"><span>PSICOLÓGICO</span><span class="alert medium">ALERTA 02</span></div><h3>DETENTION</h3><p>Uma escola isolada guarda segredos ligados à história, à cultura e ao folclore de Taiwan.</p><div class="card-footer"><span>2D / NARRATIVO</span><a href="#dossier-detention">CONSULTAR FICHA ↗</a></div></div>
+        </article>
+
+        <article class="game-card" data-category="psicologico" data-search="mundaun folclore suíço montanha desenho feito a mão psicológico">
+          <a class="card-image" href="#dossier-mundaun" aria-label="Abrir dossiê Mundaun">
+            <img src="https://cdn.akamai.steamstatic.com/steam/apps/720350/header.jpg" alt="Imagem oficial de Mundaun" loading="lazy">
+            <span class="card-number">DOSSIÊ 004</span><span class="card-open">ABRIR ↗</span>
+          </a>
+          <div class="card-content"><div class="card-tags"><span>FOLCLORE</span><span class="alert medium">ALERTA 02</span></div><h3>MUNDAUN</h3><p>Uma viagem por um vale alpino desenhado à mão, onde lendas antigas parecem continuar vivas.</p><div class="card-footer"><span>EXPLORAÇÃO / FOLK HORROR</span><a href="#dossier-mundaun">CONSULTAR FICHA ↗</a></div></div>
+        </article>
+
+        <article class="game-card" data-category="pixel" data-search="world of horror pixel art lovecraft junji ito roguelite investigação">
+          <a class="card-image" href="#dossier-world" aria-label="Abrir dossiê World of Horror">
+            <img src="https://cdn.akamai.steamstatic.com/steam/apps/913740/header.jpg" alt="Imagem oficial de World of Horror" loading="lazy">
+            <span class="card-number">DOSSIÊ 005</span><span class="card-open">ABRIR ↗</span>
+          </a>
+          <div class="card-content"><div class="card-tags"><span>PIXEL ART</span><span class="alert high">ALERTA 03</span></div><h3>WORLD OF HORROR</h3><p>Uma cidade costeira enfrenta acontecimentos inexplicáveis em uma homenagem ao horror cósmico.</p><div class="card-footer"><span>ROGUELITE / INVESTIGAÇÃO</span><a href="#dossier-world">CONSULTAR FICHA ↗</a></div></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>NENHUM REGISTRO CORRESPONDE À BUSCA. TENTE OUTROS TERMOS.</p>
+    </section>
+
+    <section class="feature-band" id="sobre">
+      <div class="feature-image">
+        <img src="https://cdn.akamai.steamstatic.com/steam/apps/720350/header.jpg" alt="Paisagem de Mundaun" loading="lazy">
+        <span class="feature-caption">FIG. 02 / ARTE OFICIAL — MUNDAUN</span>
+      </div>
+      <div class="feature-copy"><p class="eyebrow"><span class="red-line"></span> SOBRE A OPERAÇÃO</p><h2>O MEDO TAMBÉM<br>ESTÁ NOS <span>DETALHES.</span></h2><p>O Arquivo Sombrio reúne jogos de horror que merecem ser descobertos. Cada ficha apresenta uma visão geral, características marcantes e caminhos para conhecer mais sobre a obra.</p><p>Não é preciso conhecer todos os clássicos para encontrar uma experiência memorável. Às vezes, os títulos mais interessantes estão fora dos holofotes.</p><a class="text-link" href="#catalogo">VOLTAR AOS DOSSIÊS <span>↗</span></a></div>
+    </section>
+
+    <section class="protocol section-wrap" id="protocolo">
+      <div class="section-heading"><div><p class="eyebrow"><span class="red-line"></span> MANUAL DO INVESTIGADOR</p><h2>PROTOCOLO <span>DE ACESSO</span></h2></div><span class="mono">DOC. 04 / 2026</span></div>
+      <div class="protocol-grid">
+        <div class="protocol-item"><span class="protocol-no">01</span><div><h3>LOCALIZE</h3><p>Use a busca ou os filtros para encontrar um jogo por nome, estilo ou palavra-chave.</p></div><span class="protocol-icon">⌕</span></div>
+        <div class="protocol-item"><span class="protocol-no">02</span><div><h3>INVESTIGUE</h3><p>Abra a ficha para ler a descrição, conferir imagens e conhecer os elementos do jogo.</p></div><span class="protocol-icon">▤</span></div>
+        <div class="protocol-item"><span class="protocol-no">03</span><div><h3>APROFUNDE</h3><p>Consulte os links de vídeos e páginas oficiais para descobrir mais sobre cada título.</p></div><span class="protocol-icon">↗</span></div>
+      </div>
+    </section>
+
+    <section class="dossiers section-wrap" id="dossies">
+      <div class="section-heading"><div><p class="eyebrow"><span class="red-line"></span> RELATÓRIOS COMPLETOS</p><h2>FICHAS <span>DE INVESTIGAÇÃO</span></h2></div><span class="mono">5 DOCUMENTOS</span></div>
+      <div class="dossier-list">
+        <article class="dossier" id="dossier-darkwood"><div class="dossier-number">001</div><div class="dossier-main"><div class="dossier-titleline"><h3>DARKWOOD</h3><span class="alert high">ALERTA 03</span></div><p>Jogo de terror e sobrevivência com perspectiva de cima para baixo. O jogador explora uma floresta perigosa, coleta recursos e precisa administrar abrigo e suprimentos. A atmosfera e a exploração são parte central da experiência.</p><div class="dossier-tags"><span>Sobrevivência</span><span>Exploração</span><span>Visão superior</span></div><div class="dossier-links"><a href="https://store.steampowered.com/app/274520/Darkwood/" target="_blank" rel="noopener">PÁGINA DO JOGO ↗</a><a href="https://www.youtube.com/results?search_query=Darkwood+gameplay" target="_blank" rel="noopener">VER GAMEPLAY ↗</a><button class="share-button" type="button" data-share="dossier-darkwood">COMPARTILHAR ↗</button></div></div><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/274520/header.jpg" alt="Capa de Darkwood" loading="lazy"></article>
+        <article class="dossier" id="dossier-signalis"><div class="dossier-number">002</div><div class="dossier-main"><div class="dossier-titleline"><h3>SIGNALIS</h3><span class="alert high">ALERTA 03</span></div><p>Uma experiência de survival horror com ficção científica, ambientada em um futuro distópico. A história acompanha Elster em uma busca que mistura mistério, memória e identidade, com exploração e gerenciamento de recursos.</p><div class="dossier-tags"><span>Ficção científica</span><span>Psicológico</span><span>Survival horror</span></div><div class="dossier-links"><a href="https://store.steampowered.com/app/1262350/SIGNALIS/" target="_blank" rel="noopener">PÁGINA DO JOGO ↗</a><a href="https://www.youtube.com/results?search_query=SIGNALIS+gameplay" target="_blank" rel="noopener">VER GAMEPLAY ↗</a><button class="share-button" type="button" data-share="dossier-signalis">COMPARTILHAR ↗</button></div></div><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1262350/header.jpg" alt="Capa de SIGNALIS" loading="lazy"></article>
+        <article class="dossier" id="dossier-detention"><div class="dossier-number">003</div><div class="dossier-main"><div class="dossier-titleline"><h3>DETENTION</h3><span class="alert medium">ALERTA 02</span></div><p>Jogo de aventura e terror em 2D ambientado em Taiwan durante um período de tensão política. A narrativa utiliza elementos da cultura e do folclore local para construir uma história de mistério e atmosfera.</p><div class="dossier-tags"><span>Narrativo</span><span>Folclore</span><span>2D</span></div><div class="dossier-links"><a href="https://store.steampowered.com/app/555220/Detention/" target="_blank" rel="noopener">PÁGINA DO JOGO ↗</a><a href="https://www.youtube.com/results?search_query=Detention+gameplay+Red+Candle+Games" target="_blank" rel="noopener">VER GAMEPLAY ↗</a><button class="share-button" type="button" data-share="dossier-detention">COMPARTILHAR ↗</button></div></div><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/555220/header.jpg" alt="Capa de Detention" loading="lazy"></article>
+        <article class="dossier" id="dossier-mundaun"><div class="dossier-number">004</div><div class="dossier-main"><div class="dossier-titleline"><h3>MUNDAUN</h3><span class="alert medium">ALERTA 02</span></div><p>Aventura de terror ambientada em um vale alpino isolado. Seu visual é desenhado à mão e sua história se inspira no folclore suíço, combinando exploração, enigmas e acontecimentos estranhos.</p><div class="dossier-tags"><span>Folclore</span><span>Exploração</span><span>Desenho à mão</span></div><div class="dossier-links"><a href="https://store.steampowered.com/app/720350/Mundaun/" target="_blank" rel="noopener">PÁGINA DO JOGO ↗</a><a href="https://www.youtube.com/results?search_query=Mundaun+gameplay" target="_blank" rel="noopener">VER GAMEPLAY ↗</a><button class="share-button" type="button" data-share="dossier-mundaun">COMPARTILHAR ↗</button></div></div><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/720350/header.jpg" alt="Capa de Mundaun" loading="lazy"></article>
+        <article class="dossier" id="dossier-world"><div class="dossier-number">005</div><div class="dossier-main"><div class="dossier-titleline"><h3>WORLD OF HORROR</h3><span class="alert high">ALERTA 03</span></div><p>RPG roguelite de investigação com estética em preto e branco. Inspirado no horror cósmico e em mangás de terror, apresenta mistérios em uma cidade tomada por acontecimentos sobrenaturais.</p><div class="dossier-tags"><span>Pixel art</span><span>Investigação</span><span>Roguelite</span></div><div class="dossier-links"><a href="https://store.steampowered.com/app/913740/WORLD_OF_HORROR/" target="_blank" rel="noopener">PÁGINA DO JOGO ↗</a><a href="https://www.youtube.com/results?search_query=World+of+Horror+gameplay" target="_blank" rel="noopener">VER GAMEPLAY ↗</a><button class="share-button" type="button" data-share="dossier-world">COMPARTILHAR ↗</button></div></div><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/913740/header.jpg" alt="Capa de World of Horror" loading="lazy"></article>
+      </div>
+    </section>
+
+    <section class="comments-section section-wrap">
+      <div class="comments-intro"><p class="eyebrow"><span class="red-line"></span> CENTRAL DE REGISTROS</p><h2>DEIXE SUA<br><span>ANOTAÇÃO.</span></h2><p>Qual desses arquivos chamou mais sua atenção? Registre sua avaliação localmente neste navegador.</p></div>
+      <form class="comment-form" id="commentForm">
+        <label for="visitorName">IDENTIFICAÇÃO</label><input id="visitorName" type="text" maxlength="30" placeholder="Seu nome ou codinome" required>
+        <label for="gameRating">DOSSIÊ AVALIADO</label><select id="gameRating" required><option value="">Selecione um jogo</option><option>Darkwood</option><option>SIGNALIS</option><option>Detention</option><option>Mundaun</option><option>World of Horror</option></select>
+        <label for="commentText">ANOTAÇÃO</label><textarea id="commentText" rows="3" maxlength="240" placeholder="Escreva sua opinião..." required></textarea>
+        <button class="button button-primary" type="submit">REGISTRAR ANOTAÇÃO ↗</button>
+        <p class="form-note">As anotações ficam salvas apenas neste dispositivo.</p>
+      </form>
+      <div class="comment-feed"><div class="feed-head"><span>REGISTROS RECENTES</span><span id="commentCount">0 ANOTAÇÕES</span></div><div id="commentList"><p class="no-comments">AINDA NÃO HÁ ANOTAÇÕES. SEJA O PRIMEIRO.</p></div></div>
+    </section>
+
+    <section class="newsletter">
+      <div><p class="eyebrow"><span class="red-line"></span> FIM DA TRANSMISSÃO?</p><h2>O ARQUIVO <span>NUNCA FECHA.</span></h2></div>
+      <a href="#inicio" class="button button-ghost">VOLTAR AO TOPO ↑</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top"><a class="brand" href="#inicio"><span class="brand-mark">A<span>/</span>S</span><span class="brand-name">ARQUIVO<span>SOMBRIO</span></span></a><p>UM CATÁLOGO INDEPENDENTE DE HORROR<br>FEITO PARA QUEM GOSTA DE INVESTIGAR.</p><div class="footer-social"><a href="#catalogo">DOSSIÊS</a><a href="#sobre">SOBRE</a><a href="#protocolo">PROTOCOLO</a></div></div>
+    <div class="footer-bottom"><span>© 2026 ARQUIVO SOMBRIO — PROJETO EDUCACIONAL.</span><span>JOGOS, MARCAS E IMAGENS PERTENCEM AOS SEUS RESPECTIVOS CRIADORES.</span><button id="privacyBtn">PRIVACIDADE & COOKIES</button></div>
+  </footer>
+
+  <div class="cookie-banner" id="cookieBanner" hidden><p><b>AVISO DE COOKIES</b><br>Este projeto usa armazenamento local apenas para lembrar sua escolha e guardar anotações neste navegador.</p><button id="acceptCookies" class="button button-primary">ENTENDI</button></div>
+  <dialog class="privacy-dialog" id="privacyDialog"><button class="dialog-close" id="closePrivacy" aria-label="Fechar">×</button><p class="eyebrow">DOCUMENTO / PRIVACIDADE</p><h2>POLÍTICA DE PRIVACIDADE</h2><p>Este site é um projeto educacional demonstrativo. A busca e os filtros funcionam no próprio navegador. As anotações e a preferência do aviso de cookies são armazenadas localmente no dispositivo por meio do armazenamento do navegador. Nenhum formulário envia dados para um servidor.</p><h3>TERMOS DE USO</h3><p>As descrições são informativas. Os nomes, marcas, jogos, capas e capturas de tela pertencem aos seus respectivos titulares. Consulte as páginas oficiais para informações atualizadas sobre cada obra.</p><button class="button button-primary" id="closePrivacyBottom">FECHAR DOCUMENTO</button></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
